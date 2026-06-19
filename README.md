@@ -1,6 +1,6 @@
 # Hi, I'm Aleksa Kis 👋
 
-**Front-End Engineer | JavaScript Enthusiast | Full-Stack Developer | React Specialist**
+** Full-Stack Developer | React Specialist | AI Enthusiast**
 
 I'm a front-end developer from Belgrade, Serbia, passionate about building scalable and user-friendly web applications.
 

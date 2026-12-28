@@ -1,7 +1,5 @@
-# Aleksa Kis
+# Hi, I'm Aleksa
 
-Software Engineer based in Belgrade, Serbia.
+Software engineer working across backend APIs, real-time streaming interfaces, developer tooling, and web applications.
 
-Working across backend services, real-time interfaces, developer tooling, and web applications — mostly with TypeScript, Node.js, React, and Python.
-
-[Website](https://aleksakis.github.io/) · [LinkedIn](https://linkedin.com/in/aleksa-kis)
+Most of my work lives in private repos, with a few side projects and tools here.

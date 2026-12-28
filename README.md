@@ -1,5 +1,7 @@
-# Hi, I'm Aleksa Kis 👋
+# Aleksa Kis
 
-**Full-Stack Engineer | React Specialist | AI Enthusiast**
+Software Engineer based in Belgrade, Serbia.
 
-I'm a full-stack developer from Belgrade, Serbia, passionate about building scalable and user-friendly web applications.
+Working across backend services, real-time interfaces, developer tooling, and web applications — mostly with TypeScript, Node.js, React, and Python.
+
+[Website](https://aleksakis.github.io/) · [LinkedIn](https://linkedin.com/in/aleksa-kis)
